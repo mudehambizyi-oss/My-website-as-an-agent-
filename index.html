@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study at Rusangu University | Africa Admissions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">
+    <img src="logo.png" alt="Logo">
+    <span>Hambizyi Admissions</span>
+  </div>
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#why">Why Rusangu</a>
+    <a href="#programs">Programs</a>
+    <a href="#mission">Mission & Vision</a>
+    <a href="#gallery">Campus Gallery</a>
+    <a href="#faqs">FAQs</a>
+    <a href="#apply">Apply</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<div class="horizontal-container">
+  <!-- Home Section -->
+  <section id="home" class="section hero">
+    <div class="hero-content">
+      <h1>Study at Rusangu University</h1>
+      <p>Join students across Africa. Affordable • Accredited • Christian Values</p>
+      <div class="hero-buttons">
+        <a href="https://wa.me/260973053584" class="btn whatsapp-btn" target="_blank">Chat via WhatsApp</a>
+        <button onclick="scrollToApply()" class="btn">Apply Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Rusangu Section -->
+  <section id="why" class="section why-rusangu">
+    <h2>Why Choose Rusangu University?</h2>
+    <div class="grid">
+      <div class="card"><i class="icon-cross"></i><h3>Christian Institution</h3><p>Founded on Christian principles, fostering moral and spiritual growth alongside academics.</p></div>
+      <div class="card"><i class="icon-graduation"></i><h3>Accredited Programs</h3><p>Fully accredited degrees recognized across Africa and internationally.</p></div>
+      <div class="card"><i class="icon-globe"></i><h3>Diverse Community</h3><p>Students from all African countries, providing a multicultural learning experience.</p></div>
+      <div class="card"><i class="icon-heart"></i><h3>Student Support</h3><p>Comprehensive academic and spiritual guidance to ensure your success.</p></div>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section id="programs" class="section programs">
+    <h2>Programs Offered</h2>
+    <div class="grid">
+      <div class="card">Business Administration</div>
+      <div class="card">Education</div>
+      <div class="card">Theology</div>
+      <div class="card">Health Sciences</div>
+      <div class="card">Social Sciences</div>
+      <div class="card">Information Technology</div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision Section -->
+  <section id="mission" class="section mission">
+    <h2>Mission & Vision</h2>
+    <div class="grid">
+      <div class="card"><h3>Our Mission</h3><p>To provide high-quality Christian education that equips students for leadership and service in Africa and the world.</p></div>
+      <div class="card"><h3>Our Vision</h3><p>To be a leading Christian university recognized for academic excellence, spiritual growth, and community impact.</p></div>
+    </div>
+  </section>
+
+  <!-- Campus Gallery Section -->
+  <section id="gallery" class="section gallery">
+    <h2>Campus Gallery</h2>
+    <div class="grid">
+      <img src="grad1.jpg" alt="Graduate">
+      <img src="grad2.jpg" alt="Graduate">
+      <img src="grad3.jpg" alt="Graduate">
+      <img src="campus1.jpg" alt="Campus View">
+      <img src="campus2.jpg" alt="Lecture Hall">
+    </div>
+  </section>
+
+  <!-- FAQs Section -->
+  <section id="faqs" class="section faqs">
+    <h2>Frequently Asked Questions</h2>
+    <div class="grid">
+      <div class="card"><h3>Who can apply?</h3><p>Any student from Africa who meets the admission criteria can apply.</p></div>
+      <div class="card"><h3>Is it affordable?</h3><p>Yes, Rusangu University offers competitive tuition fees and scholarship opportunities.</p></div>
+      <div class="card"><h3>Do you provide accommodation?</h3><p>Yes, there are safe and comfortable on-campus hostels for students.</p></div>
+      <div class="card"><h3>What about student support?</h3><p>We provide academic guidance, counseling, and spiritual mentorship.</p></div>
+    </div>
+  </section>
+
+  <!-- Apply Section -->
+  <section id="apply" class="section apply">
+    <h2>Apply Now</h2>
+    <form id="appForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="text" id="country" placeholder="Country" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required>
+      <select id="program" required>
+        <option value="">Select Program</option>
+        <option>Business</option>
+        <option>Education</option>
+        <option>Theology</option>
+        <option>Health Sciences</option>
+        <option>Information Technology</option>
+      </select>
+      <button type="submit">Submit Application</button>
+      <p id="formMsg"></p>
+    </form>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="section testimonials">
+    <h2>What Students Say</h2>
+    <div class="testimonial-container" id="testimonialBox">Loading testimonials...</div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <h2>Contact Agent</h2>
+    <p><strong>Mudenda Hambizyi</strong></p>
+    <p><i class="fab fa-whatsapp"></i> +260973053584</p>
+  </section>
+</div>
+
+<!-- Official Floating WhatsApp Button -->
+<a href="https://wa.me/260973053584" class="whatsapp-float" target="_blank">
+  <img src="whatsapp-icon.png" alt="WhatsApp Chat">
+</a>
+
+<footer>
+  <p>Independent Recruitment Agent assisting students applying to Rusangu University</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
